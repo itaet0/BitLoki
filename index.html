@@ -1,0 +1,33 @@
+<div class="container">
+
+  <h1>BitLoki</h1>
+
+  <div class="tabs">
+
+    <button id="encodeTab" class="active">Encode</button>
+
+    <button id="decodeTab">Decode</button>
+
+  </div>
+
+  <div class="drop-area" id="dropArea">
+
+    <p>Drag & Drop Image or Click to Upload</p>
+
+    <input type="file" id="imageInput" accept="image/png, image/jpeg" hidden>
+
+    <img id="uploadPreview" style="display:none; max-height:80px; margin-top:10px; border:1px solid #14b8a6; border-radius:5px;">
+
+  </div>
+
+  <textarea id="secretMessage" placeholder="Enter hidden message..."></textarea>
+
+  <button id="actionBtn">Encode Image</button>
+
+  <div id="status"></div>
+
+  <button id="downloadBtn" style="display:none;">Download Encoded Image</button>
+
+  <canvas id="canvas" style="display:none;"></canvas>
+
+</div>
