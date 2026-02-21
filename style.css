@@ -1,0 +1,149 @@
+body {
+
+  margin: 0;
+
+  font-family: 'Segoe UI', sans-serif;
+
+  background: #0f172a;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+}
+
+.container {
+
+  width: 400px;
+
+  padding: 20px;
+
+  border: 1px solid rgba(20,184,166,0.3);
+
+  border-radius: 12px;
+
+  background: #111827;
+
+  box-shadow: 0 0 20px rgba(20,184,166,0.1);
+
+}
+
+h1 {
+
+  text-align: center;
+
+  color: #14b8a6;
+
+  text-shadow: 0 0 10px #14b8a6;
+
+}
+
+.tabs {
+
+  display: flex;
+
+  margin-bottom: 15px;
+
+}
+
+.tabs button {
+
+  flex: 1;
+
+  padding: 10px;
+
+  background: none;
+
+  border: 1px solid #14b8a6;
+
+  color: #14b8a6;
+
+  cursor: pointer;
+
+}
+
+.tabs button.active {
+
+  background: #14b8a6;
+
+  color: black;
+
+}
+
+.drop-area {
+
+  border: 2px dashed #14b8a6;
+
+  padding: 20px;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  margin-bottom: 10px;
+
+}
+
+textarea {
+
+  width: 100%;
+
+  height: 80px;
+
+  background: #0f172a;
+
+  border: 1px solid #14b8a6;
+
+  color: white;
+
+  padding: 8px;
+
+  margin-bottom: 10px;
+
+  box-sizing: border-box;
+
+  resize: vertical;
+
+}
+
+button#actionBtn, #downloadBtn {
+
+  width: 100%;
+
+  padding: 15px;
+
+  background: #14b8a6;
+
+  border: none;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  font-size: 1.1em;
+
+  margin-bottom: 10px;
+
+}
+
+button#downloadBtn:hover {
+
+  background: #0fd1c2;
+
+}
+
+#status {
+
+  margin-top: 10px;
+
+  font-size: 0.9em;
+
+  text-align: center;
+
+}
